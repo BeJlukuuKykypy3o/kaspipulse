@@ -1,0 +1,19 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,132501510,"Конструктор Bricks Конструкто Стич 956575, деталей 354 шт",844,22,2 строк → 1; min_price=844; best_merchant='30300869'
+2_dedup,merged,duplicate_sku,132501510,"Конструктор Bricks Конструкто Стич 956575, деталей 354 шт",844,22,2 строк → 1; min_price=844; best_merchant='30300869'
+2_dedup,merged,duplicate_sku,150514729,"Конструктор LEGO Harry Potter 76449, деталей 518 шт",45738,0,2 строк → 1; min_price=45738; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,150514729,"Конструктор LEGO Harry Potter 76449, деталей 518 шт",45738,0,2 строк → 1; min_price=45738; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,121100243,"Конструктор Bricks Король Лев W2601-33, деталей 135 шт",949,3,2 строк → 1; min_price=949; best_merchant='30051703'
+2_dedup,merged,duplicate_sku,121100243,"Конструктор Bricks Король Лев W2601-33, деталей 135 шт",949,3,2 строк → 1; min_price=949; best_merchant='30051703'
+2_dedup,merged,duplicate_sku,152802058,"Конструктор LEGO Соник Машина Соника: «Скоростная звезда» 77117, деталей 126 шт",4940,46,2 строк → 1; min_price=4940; best_merchant='Evrika'
+2_dedup,merged,duplicate_sku,152802058,"Конструктор LEGO Соник Машина Соника: «Скоростная звезда» 77117, деталей 126 шт",4940,46,2 строк → 1; min_price=4940; best_merchant='Evrika'
+2_dedup,merged,duplicate_sku,153897179,"Конструктор LEGO Disney Princess 43285, деталей 179 шт",19995,2,2 строк → 1; min_price=19995; best_merchant='277001'
+2_dedup,merged,duplicate_sku,153897179,"Конструктор LEGO Disney Princess 43285, деталей 179 шт",19995,2,2 строк → 1; min_price=19995; best_merchant='277001'
+2_dedup,merged,duplicate_sku,148314288,"Конструктор GREAT LIFE Полицейский патрульный корабль HGM-GZ4164-2, деталей 285 ",7099,2,2 строк → 1; min_price=7099; best_merchant='30439724'
+2_dedup,merged,duplicate_sku,148314288,"Конструктор GREAT LIFE Полицейский патрульный корабль HGM-GZ4164-2, деталей 285 ",7099,2,2 строк → 1; min_price=7099; best_merchant='30439724'
+6_outliers,flagged,abnormal_delta_reviews,115431168,"Конструктор Магнитный конструктор 18714395_652036, деталей 64 шт",1799,571,Δreviews=3 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,142939690,"Конструктор MiBaby Spongebob Squarepants Mi-5555, деталей 662 шт",1490,37,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,136692275,"Конструктор Minecraft 427120510, деталей 202 шт",3800,207,Δreviews=3 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,152882934,"Конструктор LEGO Speed Champions Спортивный гиперкар Bugatti Vision GT 77253, де",13940,24,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,153877314,"Конструктор LEGO Мотоцикл Человека-паука против Призрачного гонщика 76335, детал",4993,16,Δreviews=3 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,120208336,"Конструктор MEKANSM конструктор из миниблоков Сиамская кошка K285, деталей 285 ш",1790,10,Δreviews=10 > threshold=1 (Q3+3.0·IQR)
