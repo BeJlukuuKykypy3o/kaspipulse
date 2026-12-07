@@ -1,0 +1,16 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,102753861,"Конструктор Block building toys 00001192, деталей 45 шт",1139,483,2 строк → 1; min_price=1139; best_merchant='30306062'
+2_dedup,merged,duplicate_sku,102753861,"Конструктор Block building toys 00001192, деталей 45 шт",1139,483,2 строк → 1; min_price=1139; best_merchant='30306062'
+2_dedup,merged,duplicate_sku,150179383,"Конструктор LEGO Friends 41739, деталей 204 шт",8490,2,2 строк → 1; min_price=8490; best_merchant='30410759'
+2_dedup,merged,duplicate_sku,150179383,"Конструктор LEGO Friends 41739, деталей 204 шт",8490,2,2 строк → 1; min_price=8490; best_merchant='30410759'
+2_dedup,merged,duplicate_sku,146969517,"Конструктор LEGO Грузовик доставки Санты 40746, деталей 224 шт",17995,3,2 строк → 1; min_price=17995; best_merchant='277001'
+2_dedup,merged,duplicate_sku,146969517,"Конструктор LEGO Грузовик доставки Санты 40746, деталей 224 шт",17995,3,2 строк → 1; min_price=17995; best_merchant='277001'
+2_dedup,merged,duplicate_sku,115160888,"Конструктор DYSev трубочки, трубопровод, трубометрик 2525tryba2, деталей 300 шт",7900,23,2 строк → 1; min_price=7900; best_merchant='10028008'
+2_dedup,merged,duplicate_sku,115160888,"Конструктор DYSev трубочки, трубопровод, трубометрик 2525tryba2, деталей 300 шт",7900,23,2 строк → 1; min_price=7900; best_merchant='10028008'
+6_outliers,flagged,abnormal_delta_reviews,120995913,"Конструктор Bricks New Винни Пух, деталей 144 шт",300,88,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,148152958,"Конструктор Ziya Домик ZIYA 10, деталей 140 шт",1999,704,Δreviews=8 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,154039059,"Конструктор Happy Future Mineсraft 038893549, деталей 350 шт",10990,28,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,139307513,"Конструктор RRD 1000 деталей RRD8, деталей 1000 шт",4990,36,Δreviews=3 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,152802058,"Конструктор LEGO Соник Машина Соника: «Скоростная звезда» 77117, деталей 126 шт",6995,49,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,152298158,"Конструктор LEGO Minecraft 21585, деталей 233 шт",9940,33,Δreviews=5 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,153877303,"Конструктор LEGO Человек-паук на мотоцикле против Носорога 11206, деталей 61 шт",5101,18,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
