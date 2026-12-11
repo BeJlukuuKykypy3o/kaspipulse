@@ -1,0 +1,13 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,117316076,"Конструктор Play The Game Цепляющиеся шарики 5604038, деталей 232 шт",2500,3,2 строк → 1; min_price=2500; best_merchant='30382485'
+2_dedup,merged,duplicate_sku,117316076,"Конструктор Play The Game Цепляющиеся шарики 5604038, деталей 232 шт",2500,3,2 строк → 1; min_price=2500; best_merchant='30382485'
+2_dedup,merged,duplicate_sku,138897327,"Конструктор FIRE Пожарная машина 533674545, деталей 398 шт",8500,1,2 строк → 1; min_price=8500; best_merchant='30467617'
+2_dedup,merged,duplicate_sku,138897327,"Конструктор FIRE Пожарная машина 533674545, деталей 398 шт",8500,1,2 строк → 1; min_price=8500; best_merchant='30467617'
+2_dedup,merged,duplicate_sku,148320694,"Конструктор Зверополис 1000033289136, деталей 147 шт",360,1,2 строк → 1; min_price=360; best_merchant='30296930'
+2_dedup,merged,duplicate_sku,148320694,"Конструктор Зверополис 1000033289136, деталей 147 шт",360,1,2 строк → 1; min_price=360; best_merchant='30296930'
+2_dedup,merged,duplicate_sku,107474181,"Конструктор Kiddy toys group BRICKS №48 №031, деталей 48 шт",1804,9,2 строк → 1; min_price=1804; best_merchant='Disneypark'
+2_dedup,merged,duplicate_sku,107474181,"Конструктор Kiddy toys group BRICKS №48 №031, деталей 48 шт",1804,9,2 строк → 1; min_price=1804; best_merchant='Disneypark'
+2_dedup,merged,duplicate_sku,120241106,"Конструктор Майнкрафт 150d, деталей 150 шт",12401,12,2 строк → 1; min_price=12401; best_merchant='16994139'
+2_dedup,merged,duplicate_sku,120241106,"Конструктор Майнкрафт 150d, деталей 150 шт",12401,12,2 строк → 1; min_price=12401; best_merchant='16994139'
+2_dedup,merged,duplicate_sku,130146120,"Конструктор LEGO Architecture 21031, деталей 333 шт",132435,1,2 строк → 1; min_price=132435; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,130146120,"Конструктор LEGO Architecture 21031, деталей 333 шт",132435,1,2 строк → 1; min_price=132435; best_merchant='14627021'
