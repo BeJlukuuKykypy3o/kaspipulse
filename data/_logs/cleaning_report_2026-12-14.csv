@@ -1,0 +1,31 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,121599894,"Конструктор LEGO Гиперкар Koenigsegg Jesko Absolut Grey Technic 42173, деталей 8",42250,37,2 строк → 1; min_price=42250; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,121599894,"Конструктор LEGO Гиперкар Koenigsegg Jesko Absolut Grey Technic 42173, деталей 8",42250,37,2 строк → 1; min_price=42250; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,100311104,"Конструктор LEGO Harry Potter 75969, деталей 971 шт",71999,10,2 строк → 1; min_price=71999; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,100311104,"Конструктор LEGO Harry Potter 75969, деталей 971 шт",71999,10,2 строк → 1; min_price=71999; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,120680876,"Конструктор Minifigures 30176836_238140575, деталей 152 шт",3499,60,2 строк → 1; min_price=3499; best_merchant='30354067'
+2_dedup,merged,duplicate_sku,120680876,"Конструктор Minifigures 30176836_238140575, деталей 152 шт",3499,60,2 строк → 1; min_price=3499; best_merchant='30354067'
+2_dedup,merged,duplicate_sku,135263543,"Конструктор LEGO Суперкар Ferrari 445719, деталей 318 шт",21999,1,"2 строк → 1; min_price=18259; best_merchant='14627021, Vsetovarykz'"
+2_dedup,merged,duplicate_sku,135263543,"Конструктор LEGO Суперкар Ferrari 445719, деталей 318 шт",18259,1,"2 строк → 1; min_price=18259; best_merchant='14627021, Vsetovarykz'"
+2_dedup,merged,duplicate_sku,108312864,"Конструктор LEGO City 60373, деталей 144 шт",12490,32,2 строк → 1; min_price=12490; best_merchant='30410759'
+2_dedup,merged,duplicate_sku,108312864,"Конструктор LEGO City 60373, деталей 144 шт",12490,32,2 строк → 1; min_price=12490; best_merchant='30410759'
+2_dedup,merged,duplicate_sku,100733880,"Конструктор LEGO Ideas 92176, деталей 1969 шт",151914,12,2 строк → 1; min_price=151914; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,100733880,"Конструктор LEGO Ideas 92176, деталей 1969 шт",151914,12,2 строк → 1; min_price=151914; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,120000563,"Конструктор Bricks Патрик Q5024, деталей 180 шт",265,38,2 строк → 1; min_price=265; best_merchant='30287062'
+2_dedup,merged,duplicate_sku,120000563,"Конструктор Bricks Патрик Q5024, деталей 180 шт",265,38,2 строк → 1; min_price=265; best_merchant='30287062'
+2_dedup,merged,duplicate_sku,132473526,"Конструктор LEGO Бамбук удачи 10344, деталей 325 шт",16093,17,2 строк → 1; min_price=16093; best_merchant='MHomeVideo'
+2_dedup,merged,duplicate_sku,132473526,"Конструктор LEGO Бамбук удачи 10344, деталей 325 шт",16093,17,2 строк → 1; min_price=16093; best_merchant='MHomeVideo'
+2_dedup,merged,duplicate_sku,119867348,"Конструктор LEGO Minecraft 21264, деталей 657 шт",77220,1,"3 строк → 1; min_price=65636; best_merchant='14627021, Vsetovarykz'"
+2_dedup,merged,duplicate_sku,119867348,"Конструктор LEGO Minecraft 21264, деталей 657 шт",77220,1,"3 строк → 1; min_price=65636; best_merchant='14627021, Vsetovarykz'"
+2_dedup,merged,duplicate_sku,119867348,"Конструктор LEGO Minecraft 21264, деталей 657 шт",65636,1,"3 строк → 1; min_price=65636; best_merchant='14627021, Vsetovarykz'"
+2_dedup,merged,duplicate_sku,112222683,"Конструктор LEGO Ninjago 71792, деталей 384 шт",39316,5,2 строк → 1; min_price=39316; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,112222683,"Конструктор LEGO Ninjago 71792, деталей 384 шт",39316,5,2 строк → 1; min_price=39316; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,132177838,"Конструктор Пластиковое основание для конструктора Домик 73829, деталей 716 шт",45000,6,2 строк → 1; min_price=45000; best_merchant='30458393'
+2_dedup,merged,duplicate_sku,132177838,"Конструктор Пластиковое основание для конструктора Домик 73829, деталей 716 шт",45000,6,2 строк → 1; min_price=45000; best_merchant='30458393'
+2_dedup,merged,duplicate_sku,121599869,"Конструктор LEGO Робот-динозавр Купера С-Рекс DREAMZzz 71484, деталей 917 шт",64999,0,2 строк → 1; min_price=64999; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,121599869,"Конструктор LEGO Робот-динозавр Купера С-Рекс DREAMZzz 71484, деталей 917 шт",64999,0,2 строк → 1; min_price=64999; best_merchant='Vsetovarykz'
+6_outliers,flagged,abnormal_delta_reviews,148152958,"Конструктор Ziya Домик ZIYA 10, деталей 140 шт",1999,716,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,103377962,"Конструктор LEGO City 60312, деталей 94 шт",5340,249,Δreviews=6 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,139995523,"Конструктор LEGO Боевой робот кружитцу Арин Ninjago 71839, деталей 213 шт",8640,90,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,132275604,"Конструктор YKO Цветы в колбе с бабочкой 2281, деталей 582 шт",4990,13,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,154039059,"Конструктор Happy Future Mineсraft 038893549, деталей 350 шт",12990,34,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
