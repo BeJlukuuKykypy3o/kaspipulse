@@ -1,10 +1,19 @@
 stage,action,reason,product_id,name,price,reviews_count,detail
-2_dedup,merged,duplicate_sku,104728433,"Конструктор Bela Spider Hero 11188, деталей 625 шт",16990,14,2 строк → 1; min_price=16990; best_merchant='17171286'
-2_dedup,merged,duplicate_sku,104728433,"Конструктор Bela Spider Hero 11188, деталей 625 шт",16990,14,2 строк → 1; min_price=16990; best_merchant='17171286'
+2_dedup,merged,duplicate_sku,141365192,"Конструктор Конструктор спецназ 4669008_741029590, деталей 30 шт",990,3,2 строк → 1; min_price=990; best_merchant='4669008'
+2_dedup,merged,duplicate_sku,141365192,"Конструктор Конструктор спецназ 4669008_741029590, деталей 30 шт",990,3,2 строк → 1; min_price=990; best_merchant='4669008'
+2_dedup,merged,duplicate_sku,152823128,"Конструктор LEGO Technic 42221, деталей 632 шт",34978,6,2 строк → 1; min_price=34978; best_merchant='Evrika'
+2_dedup,merged,duplicate_sku,152823128,"Конструктор LEGO Technic 42221, деталей 632 шт",34978,6,2 строк → 1; min_price=34978; best_merchant='Evrika'
+6_outliers,flagged,abnormal_delta_reviews,148152958,"Конструктор Ziya Домик ZIYA 10, деталей 140 шт",1999,722,Δreviews=6 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,139327417,"Конструктор Mi-Ai RoboSheber Robosheber, деталей 560 шт",25990,380,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
 6_outliers,flagged,abnormal_delta_reviews,136692275,"Конструктор Minecraft 427120510, деталей 202 шт",3900,212,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
-6_outliers,flagged,abnormal_delta_reviews,101804079,"Конструктор Magnetspel Неокуб 216-01, деталей 216 шт",2750,213,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
-6_outliers,flagged,abnormal_delta_reviews,138426735,"Конструктор Губка Боб, Мистер Крабс, Патрик и Сквидвард 1126651, деталей 499 шт",1202,99,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
-6_outliers,flagged,abnormal_delta_reviews,132483396,"Конструктор LEGO City 60451, деталей 184 шт",8740,40,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,103377962,"Конструктор LEGO City 60312, деталей 94 шт",5340,254,Δreviews=5 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,132478257,"Конструктор LEGO Веселый кот 31163, деталей 407 шт",16040,82,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,139995523,"Конструктор LEGO Боевой робот кружитцу Арин Ninjago 71839, деталей 213 шт",8640,92,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,101804079,"Конструктор Magnetspel Неокуб 216-01, деталей 216 шт",2744,213,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,147986650,"Магнитный конструктор в стиле Майнкрафт GPKSHOP, 142 деталей",8094,98,Δreviews=3 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,138426735,"Конструктор Губка Боб, Мистер Крабс, Патрик и Сквидвард 1126651, деталей 499 шт",1392,101,Δreviews=4 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,132483396,"Конструктор LEGO City 60451, деталей 184 шт",8740,41,Δreviews=3 > threshold=1 (Q3+3.0·IQR)
 6_outliers,flagged,abnormal_delta_reviews,145538466,"Конструктор Dummy. Фигурка, конструктор. Аналоги: Dummy 13, Lucky Titan, T13 A00",799,69,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,152298158,"Конструктор LEGO Minecraft 21585, деталей 233 шт",9940,41,Δreviews=3 > threshold=1 (Q3+3.0·IQR)
 6_outliers,flagged,abnormal_delta_reviews,153858010,"Конструктор LEGO Приключения Стива в тайге 21583, деталей 79 шт",4640,29,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
-6_outliers,flagged,abnormal_delta_reviews,153877314,"Конструктор LEGO Мотоцикл Человека-паука против Призрачного гонщика 76335, детал",5101,29,Δreviews=4 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,153877314,"Конструктор LEGO Мотоцикл Человека-паука против Призрачного гонщика 76335, детал",5101,30,Δreviews=5 > threshold=1 (Q3+3.0·IQR)
