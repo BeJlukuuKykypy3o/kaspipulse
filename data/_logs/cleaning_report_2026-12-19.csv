@@ -1,0 +1,39 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,110641543,"Конструктор LEGO Ninjago 71793, деталей 479 шт",40489,9,"2 строк → 1; min_price=33605; best_merchant='14627021, Vsetovarykz'"
+2_dedup,merged,duplicate_sku,110641543,"Конструктор LEGO Ninjago 71793, деталей 479 шт",33605,9,"2 строк → 1; min_price=33605; best_merchant='14627021, Vsetovarykz'"
+2_dedup,merged,duplicate_sku,135269769,"Конструктор LEGO Speed Champions 77245, деталей 269 шт",15393,25,2 строк → 1; min_price=15393; best_merchant='MHomeVideo'
+2_dedup,merged,duplicate_sku,135269769,"Конструктор LEGO Speed Champions 77245, деталей 269 шт",15393,25,2 строк → 1; min_price=15393; best_merchant='MHomeVideo'
+2_dedup,merged,duplicate_sku,108021606,"Конструктор Hero X робот Stormer 9406, деталей 10 шт",1999,6,"2 строк → 1; min_price=1679; best_merchant='17217403, 3081001'"
+2_dedup,merged,duplicate_sku,108021606,"Конструктор Hero X робот Stormer 9406, деталей 10 шт",1679,6,"2 строк → 1; min_price=1679; best_merchant='17217403, 3081001'"
+2_dedup,merged,duplicate_sku,100914147,"Конструктор LEGO Technic 42123, деталей 830 шт",42835,23,2 строк → 1; min_price=42835; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,100914147,"Конструктор LEGO Technic 42123, деталей 830 шт",42835,23,2 строк → 1; min_price=42835; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,115790560,"Конструктор LEGO City 60419, деталей 980 шт",95170,1,2 строк → 1; min_price=95170; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,115790560,"Конструктор LEGO City 60419, деталей 980 шт",95170,1,2 строк → 1; min_price=95170; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,143492774,"Конструктор LEGO Средневековый замок конного рыцаря Creator 31168, деталей 1371 ",79934,2,2 строк → 1; min_price=79934; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,143492774,"Конструктор LEGO Средневековый замок конного рыцаря Creator 31168, деталей 1371 ",79934,2,2 строк → 1; min_price=79934; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,118217458,"Конструктор Юрта 673001101, деталей 778 шт",9997,3,2 строк → 1; min_price=9997; best_merchant='30300869'
+2_dedup,merged,duplicate_sku,118217458,"Конструктор Юрта 673001101, деталей 778 шт",9997,3,2 строк → 1; min_price=9997; best_merchant='30300869'
+2_dedup,merged,duplicate_sku,115790568,"Конструктор LEGO Friends 42605, деталей 981 шт",48653,2,2 строк → 1; min_price=48653; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,115790568,"Конструктор LEGO Friends 42605, деталей 981 шт",48653,2,2 строк → 1; min_price=48653; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,112463968,"Конструктор Beinzi Ежик 42134, деталей 48 шт",1666,5,2 строк → 1; min_price=1666; best_merchant='30388021'
+2_dedup,merged,duplicate_sku,112463968,"Конструктор Beinzi Ежик 42134, деталей 48 шт",1666,5,2 строк → 1; min_price=1666; best_merchant='30388021'
+2_dedup,merged,duplicate_sku,116093965,"Конструктор Спанч боб 15216013_941447, деталей 145 шт",463,0,2 строк → 1; min_price=463; best_merchant='30381331'
+2_dedup,merged,duplicate_sku,116093965,"Конструктор Спанч боб 15216013_941447, деталей 145 шт",463,0,2 строк → 1; min_price=463; best_merchant='30381331'
+2_dedup,merged,duplicate_sku,120144301,"Конструктор MEKANSM конструктор из миниблоков Кошка Маппет 154904, деталей 235 ш",1790,7,2 строк → 1; min_price=1790; best_merchant='30041949'
+2_dedup,merged,duplicate_sku,120144301,"Конструктор MEKANSM конструктор из миниблоков Кошка Маппет 154904, деталей 235 ш",1790,7,2 строк → 1; min_price=1790; best_merchant='30041949'
+2_dedup,merged,duplicate_sku,107006341,"Конструктор LEGO Technic H175, деталей 2001 шт",129798,5,2 строк → 1; min_price=129798; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,107006341,"Конструктор LEGO Technic H175, деталей 2001 шт",129798,5,2 строк → 1; min_price=129798; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,145911576,"Конструктор GREAT LIFE Аэропорт GL-HS3082, деталей 1200 шт",13887,2,2 строк → 1; min_price=13887; best_merchant='30439724'
+2_dedup,merged,duplicate_sku,145911576,"Конструктор GREAT LIFE Аэропорт GL-HS3082, деталей 1200 шт",13887,2,2 строк → 1; min_price=13887; best_merchant='30439724'
+2_dedup,merged,duplicate_sku,109804103,"Конструктор SLUBAN Розовая мечта. Зимняя сказка замок M38-B0898, деталей 447 шт",10850,1,2 строк → 1; min_price=10850; best_merchant='11219011'
+2_dedup,merged,duplicate_sku,109804103,"Конструктор SLUBAN Розовая мечта. Зимняя сказка замок M38-B0898, деталей 447 шт",10850,1,2 строк → 1; min_price=10850; best_merchant='11219011'
+2_dedup,merged,duplicate_sku,112432572,"Конструктор LEGO Super Mario 71421, деталей 174 шт",26999,0,2 строк → 1; min_price=26999; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,112432572,"Конструктор LEGO Super Mario 71421, деталей 174 шт",26999,0,2 строк → 1; min_price=26999; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,104185001,"Конструктор SLUBAN АВИАЦИЯ B0930, деталей 731 шт",21600,3,2 строк → 1; min_price=21600; best_merchant='30039103'
+2_dedup,merged,duplicate_sku,104185001,"Конструктор SLUBAN АВИАЦИЯ B0930, деталей 731 шт",21600,3,2 строк → 1; min_price=21600; best_merchant='30039103'
+2_dedup,merged,duplicate_sku,107689825,"Конструктор Стол со стульями LT-2022M582, деталей 583 шт",22440,48,2 строк → 1; min_price=22440; best_merchant='30383686'
+2_dedup,merged,duplicate_sku,107689825,"Конструктор Стол со стульями LT-2022M582, деталей 583 шт",22440,48,2 строк → 1; min_price=22440; best_merchant='30383686'
+2_dedup,merged,duplicate_sku,108353518,"Конструктор LEGO Friends 41730, деталей 853 шт",46800,5,2 строк → 1; min_price=46800; best_merchant='Luzinvf'
+2_dedup,merged,duplicate_sku,108353518,"Конструктор LEGO Friends 41730, деталей 853 шт",46800,5,2 строк → 1; min_price=46800; best_merchant='Luzinvf'
+6_outliers,flagged,abnormal_delta_reviews,148152958,"Конструктор Ziya Домик ZIYA 10, деталей 140 шт",1999,732,Δreviews=7 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,103377962,"Конструктор LEGO City 60312, деталей 94 шт",4834,267,Δreviews=6 > threshold=5 (Q3+3.0·IQR)
