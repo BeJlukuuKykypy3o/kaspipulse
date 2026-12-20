@@ -1,0 +1,32 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,7203353,"Конструктор LEGO Friends 41366, деталей 335 шт",24646,6,2 строк → 1; min_price=24646; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,7203353,"Конструктор LEGO Friends 41366, деталей 335 шт",24646,6,2 строк → 1; min_price=24646; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,7201715,LEGO Super Heroes 76044 Битва Супергероев,49999,1,2 строк → 1; min_price=49999; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,7201715,LEGO Super Heroes 76044 Битва Супергероев,49999,1,2 строк → 1; min_price=49999; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,120143965,"Конструктор MEKANSM конструктор из миниблоков Кошка Биколор 154900, деталей 224 ",1790,7,2 строк → 1; min_price=1790; best_merchant='30041949'
+2_dedup,merged,duplicate_sku,120143965,"Конструктор MEKANSM конструктор из миниблоков Кошка Биколор 154900, деталей 224 ",1790,7,2 строк → 1; min_price=1790; best_merchant='30041949'
+2_dedup,merged,duplicate_sku,140632221,"Конструктор LEGO Icons 10367, деталей 1201 шт",74724,0,2 строк → 1; min_price=74724; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,140632221,"Конструктор LEGO Icons 10367, деталей 1201 шт",74724,0,2 строк → 1; min_price=74724; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,101033652,"Конструктор LEGO Серия 21 Minifigures 71029, деталей 8 шт",19999,3,2 строк → 1; min_price=19999; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,101033652,"Конструктор LEGO Серия 21 Minifigures 71029, деталей 8 шт",19999,3,2 строк → 1; min_price=19999; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,153897179,"Конструктор LEGO Disney Princess 43285, деталей 179 шт",14510,3,2 строк → 1; min_price=14510; best_merchant='MHomeVideo'
+2_dedup,merged,duplicate_sku,153897179,"Конструктор LEGO Disney Princess 43285, деталей 179 шт",14510,3,2 строк → 1; min_price=14510; best_merchant='MHomeVideo'
+2_dedup,merged,duplicate_sku,148402017,"Конструктор Поезд 673910624, деталей 84 шт",9963,8,2 строк → 1; min_price=9963; best_merchant='30480070'
+2_dedup,merged,duplicate_sku,148402017,"Конструктор Поезд 673910624, деталей 84 шт",9963,8,2 строк → 1; min_price=9963; best_merchant='30480070'
+2_dedup,merged,duplicate_sku,140267609,"Конструктор 3D Мини-конструктор Bricks ""Тор"" (MARVEL) 4564, деталей 120 шт",420,4,2 строк → 1; min_price=420; best_merchant='30418706'
+2_dedup,merged,duplicate_sku,140267609,"Конструктор 3D Мини-конструктор Bricks ""Тор"" (MARVEL) 4564, деталей 120 шт",420,4,2 строк → 1; min_price=420; best_merchant='30418706'
+2_dedup,merged,duplicate_sku,141133247,"Конструктор LEGO Marvel Super Heroes 76309, деталей 254 шт",20740,6,2 строк → 1; min_price=20740; best_merchant='Evrika'
+2_dedup,merged,duplicate_sku,141133247,"Конструктор LEGO Marvel Super Heroes 76309, деталей 254 шт",20740,6,2 строк → 1; min_price=20740; best_merchant='Evrika'
+2_dedup,merged,duplicate_sku,101318833,"Конструктор SLUBAN Самосвал M38-B9500, деталей 93 шт",1990,4,2 строк → 1; min_price=1990; best_merchant='11208010'
+2_dedup,merged,duplicate_sku,101318833,"Конструктор SLUBAN Самосвал M38-B9500, деталей 93 шт",1990,4,2 строк → 1; min_price=1990; best_merchant='11208010'
+2_dedup,merged,duplicate_sku,142824567,"Конструктор Человек Паук 867922734, деталей 52 шт",2851,6,2 строк → 1; min_price=2851; best_merchant='30128437'
+2_dedup,merged,duplicate_sku,142824567,"Конструктор Человек Паук 867922734, деталей 52 шт",2851,6,2 строк → 1; min_price=2851; best_merchant='30128437'
+6_outliers,flagged,abnormal_delta_reviews,116113041,"Конструктор магнитный конструктор 30174474_653088, деталей 60 шт",3337,1386,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,148152958,"Конструктор Ziya Домик ZIYA 10, деталей 140 шт",1999,736,Δreviews=4 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,113730776,"Конструктор Домики 452339, деталей 98 шт",994,1045,Δreviews=3 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,103377962,"Конструктор LEGO City 60312, деталей 94 шт",6750,272,Δreviews=5 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,120634927,"Конструктор LELEBROTHER Военный корабль 8870, деталей 524 шт",2099,114,Δreviews=3 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,152100939,"Конструктор INDeed Wedo 2.0 IND-280 аккумуляторный, деталей 280 шт",9980,11,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,152882934,"Конструктор LEGO Speed Champions Спортивный гиперкар Bugatti Vision GT 77253, де",14240,39,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,152759450,"Конструктор LEGO Technic 42218, деталей 117 шт",4980,33,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,153877303,"Конструктор LEGO Человек-паук на мотоцикле против Носорога 11206, деталей 61 шт",4840,31,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
