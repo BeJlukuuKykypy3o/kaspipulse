@@ -1,0 +1,74 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,132403305,"Конструктор LEGO Creator 31164, деталей 281 шт",21499,15,2 строк → 1; min_price=21499; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,132403305,"Конструктор LEGO Creator 31164, деталей 281 шт",21499,15,2 строк → 1; min_price=21499; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,114041250,"Конструктор LELEBROTHER космодром 829878, деталей 458 шт",4489,17,2 строк → 1; min_price=4489; best_merchant='30413847'
+2_dedup,merged,duplicate_sku,114041250,"Конструктор LELEBROTHER космодром 829878, деталей 458 шт",4489,17,2 строк → 1; min_price=4489; best_merchant='30413847'
+2_dedup,merged,duplicate_sku,119939470,"Конструктор LEGO Грузовик-автовоз со спортивными автомобилями City 60408, детале",86846,5,"2 строк → 1; min_price=72082; best_merchant='14627021, Vsetovarykz'"
+2_dedup,merged,duplicate_sku,119939470,"Конструктор LEGO Грузовик-автовоз со спортивными автомобилями City 60408, детале",72082,5,"2 строк → 1; min_price=72082; best_merchant='14627021, Vsetovarykz'"
+2_dedup,merged,duplicate_sku,132836101,"Конструктор Bricks Веном F3024, деталей 100 шт",300,66,2 строк → 1; min_price=300; best_merchant='17118236'
+2_dedup,merged,duplicate_sku,132836101,"Конструктор Bricks Веном F3024, деталей 100 шт",300,66,2 строк → 1; min_price=300; best_merchant='17118236'
+2_dedup,merged,duplicate_sku,129411981,"Конструктор Конструктор, City 40015 ""Скоростной пассажирский поезд на управлении",37989,2,2 строк → 1; min_price=37989; best_merchant='30350313'
+2_dedup,merged,duplicate_sku,129411981,"Конструктор Конструктор, City 40015 ""Скоростной пассажирский поезд на управлении",37989,2,2 строк → 1; min_price=37989; best_merchant='30350313'
+2_dedup,merged,duplicate_sku,143492786,"Конструктор LEGO Дикие животные: Тропический Тукан Creator 31173, деталей 225 шт",6540,32,2 строк → 1; min_price=6540; best_merchant='12233445'
+2_dedup,merged,duplicate_sku,143492786,"Конструктор LEGO Дикие животные: Тропический Тукан Creator 31173, деталей 225 шт",6540,32,2 строк → 1; min_price=6540; best_merchant='12233445'
+2_dedup,merged,duplicate_sku,108108847,"Конструктор LEGO Star Wars 75329, деталей 665 шт",52272,0,2 строк → 1; min_price=52272; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,108108847,"Конструктор LEGO Star Wars 75329, деталей 665 шт",52272,0,2 строк → 1; min_price=52272; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,142073943,"Конструктор Bricks Disney C1041, деталей 204 шт",463,1,2 строк → 1; min_price=463; best_merchant='30381331'
+2_dedup,merged,duplicate_sku,142073943,"Конструктор Bricks Disney C1041, деталей 204 шт",463,1,2 строк → 1; min_price=463; best_merchant='30381331'
+2_dedup,merged,duplicate_sku,100914147,"Конструктор LEGO Technic 42123, деталей 830 шт",42835,23,2 строк → 1; min_price=42835; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,100914147,"Конструктор LEGO Technic 42123, деталей 830 шт",42835,23,2 строк → 1; min_price=42835; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,116980384,"стол Istochnik_884899184, деталей 209 шт",19999,21,2 строк → 1; min_price=19999; best_merchant='30377294'
+2_dedup,merged,duplicate_sku,116980384,"стол Istochnik_884899184, деталей 209 шт",19999,21,2 строк → 1; min_price=19999; best_merchant='30377294'
+2_dedup,merged,duplicate_sku,141133377,"Конструктор LEGO Technic 89750412, деталей 130 шт",22999,0,2 строк → 1; min_price=22999; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,141133377,"Конструктор LEGO Technic 89750412, деталей 130 шт",22999,0,2 строк → 1; min_price=22999; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,110641709,"Конструктор LEGO Disney Princess 43218, деталей 175 шт",23995,10,2 строк → 1; min_price=23995; best_merchant='277001'
+2_dedup,merged,duplicate_sku,110641709,"Конструктор LEGO Disney Princess 43218, деталей 175 шт",23995,10,2 строк → 1; min_price=23995; best_merchant='277001'
+2_dedup,merged,duplicate_sku,143597720,"Конструктор LEGO Звездолет Джанго Фетта 75433, деталей 707 шт",49595,4,2 строк → 1; min_price=49595; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,143597720,"Конструктор LEGO Звездолет Джанго Фетта 75433, деталей 707 шт",49595,4,2 строк → 1; min_price=49595; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,142074655,"Конструктор Bricks Disney C1038, деталей 140 шт",359,0,2 строк → 1; min_price=359; best_merchant='30451081'
+2_dedup,merged,duplicate_sku,142074655,"Конструктор Bricks Disney C1038, деталей 140 шт",359,0,2 строк → 1; min_price=359; best_merchant='30451081'
+2_dedup,merged,duplicate_sku,148065727,"Конструктор RoboPark Робототехника 101349490, деталей 280 шт",26290,15,2 строк → 1; min_price=26290; best_merchant='18429043'
+2_dedup,merged,duplicate_sku,148065727,"Конструктор RoboPark Робототехника 101349490, деталей 280 шт",26290,15,2 строк → 1; min_price=26290; best_merchant='18429043'
+2_dedup,merged,duplicate_sku,129329887,"Конструктор Конструктор пластмассовый 5030 30291782_4508, деталей 50 шт",1800,16,2 строк → 1; min_price=1800; best_merchant='30317296'
+2_dedup,merged,duplicate_sku,129329887,"Конструктор Конструктор пластмассовый 5030 30291782_4508, деталей 50 шт",1800,16,2 строк → 1; min_price=1800; best_merchant='30317296'
+2_dedup,merged,duplicate_sku,107710862,"Конструктор Маквин Тачки 204203, деталей 2900 шт",2200,5,2 строк → 1; min_price=2200; best_merchant='30342179'
+2_dedup,merged,duplicate_sku,107710862,"Конструктор Маквин Тачки 204203, деталей 2900 шт",2200,5,2 строк → 1; min_price=2200; best_merchant='30342179'
+2_dedup,merged,duplicate_sku,115846845,"Конструктор SLUBAN Конструктор Модельки: Бронеавтомобиль M38-B1179 //2, деталей ",9899,4,2 строк → 1; min_price=9899; best_merchant='30318588'
+2_dedup,merged,duplicate_sku,115846845,"Конструктор SLUBAN Конструктор Модельки: Бронеавтомобиль M38-B1179 //2, деталей ",9899,4,2 строк → 1; min_price=9899; best_merchant='30318588'
+2_dedup,merged,duplicate_sku,114041253,"Конструктор LELEBROTHER космодром 374370, деталей 130 шт",1990,1,2 строк → 1; min_price=1990; best_merchant='30413847'
+2_dedup,merged,duplicate_sku,114041253,"Конструктор LELEBROTHER космодром 374370, деталей 130 шт",1990,1,2 строк → 1; min_price=1990; best_merchant='30413847'
+2_dedup,merged,duplicate_sku,134979789,"Конструктор 1234 30238160_452038927, деталей 102 шт",448,1,2 строк → 1; min_price=448; best_merchant='30383686'
+2_dedup,merged,duplicate_sku,134979789,"Конструктор 1234 30238160_452038927, деталей 102 шт",448,1,2 строк → 1; min_price=448; best_merchant='30383686'
+2_dedup,merged,duplicate_sku,136394181,"Конструктор С пультом управления 00312, деталей 312 шт",15350,4,2 строк → 1; min_price=15350; best_merchant='18390029'
+2_dedup,merged,duplicate_sku,136394181,"Конструктор С пультом управления 00312, деталей 312 шт",15350,4,2 строк → 1; min_price=15350; best_merchant='18390029'
+2_dedup,merged,duplicate_sku,119128092,"Конструктор Technique technique машина Lamborghini 16003, деталей 3696 шт",29350,2,2 строк → 1; min_price=29350; best_merchant='30313917'
+2_dedup,merged,duplicate_sku,119128092,"Конструктор Technique technique машина Lamborghini 16003, деталей 3696 шт",29350,2,2 строк → 1; min_price=29350; best_merchant='30313917'
+2_dedup,merged,duplicate_sku,122589307,"Конструктор 1231 Skibidi Toilet скибиди туалет конструктор 1, деталей 355 шт",3900,7,2 строк → 1; min_price=3900; best_merchant='30349238'
+2_dedup,merged,duplicate_sku,122589307,"Конструктор 1231 Skibidi Toilet скибиди туалет конструктор 1, деталей 355 шт",3900,7,2 строк → 1; min_price=3900; best_merchant='30349238'
+2_dedup,merged,duplicate_sku,122155388,"Конструктор Балдырган робот-машины отсутствует, деталей 26 шт",11490,7,2 строк → 1; min_price=11490; best_merchant='30248181'
+2_dedup,merged,duplicate_sku,122155388,"Конструктор Балдырган робот-машины отсутствует, деталей 26 шт",11490,7,2 строк → 1; min_price=11490; best_merchant='30248181'
+2_dedup,merged,duplicate_sku,139606363,"Конструктор LEGO Star Wars 75399, деталей 594 шт",49199,4,2 строк → 1; min_price=49199; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,139606363,"Конструктор LEGO Star Wars 75399, деталей 594 шт",49199,4,2 строк → 1; min_price=49199; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,109507196,"Конструктор Чужой 17373257_426328, деталей 603 шт",12960,0,2 строк → 1; min_price=12960; best_merchant='30039103'
+2_dedup,merged,duplicate_sku,109507196,"Конструктор Чужой 17373257_426328, деталей 603 шт",12960,0,2 строк → 1; min_price=12960; best_merchant='30039103'
+2_dedup,merged,duplicate_sku,132836125,"Конструктор LELEBROTHER Potted Plant W1504-11, деталей 73 шт",642,0,2 строк → 1; min_price=642; best_merchant='30452733'
+2_dedup,merged,duplicate_sku,132836125,"Конструктор LELEBROTHER Potted Plant W1504-11, деталей 73 шт",642,0,2 строк → 1; min_price=642; best_merchant='30452733'
+2_dedup,merged,duplicate_sku,131422992,"Конструктор FEELO Домик с мебелью 1806, деталей 152 шт",15990,2,2 строк → 1; min_price=15990; best_merchant='30352665'
+2_dedup,merged,duplicate_sku,131422992,"Конструктор FEELO Домик с мебелью 1806, деталей 152 шт",15990,2,2 строк → 1; min_price=15990; best_merchant='30352665'
+6_outliers,flagged,abnormal_delta_reviews,116113041,"Конструктор магнитный конструктор 30174474_653088, деталей 60 шт",3123,1388,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,142963254,"Конструктор MiBaby Lilo and Stitch Mi-0018, деталей 470 шт",890,40,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,155357162,"Конструктор MiBaby Ник и Джуди Mi010, деталей 147 шт",890,135,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,139153674,"Конструктор Майнкрафт 1305300, деталей 300 шт",6995,155,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,162457646,"Конструктор OKKS Конструктор Городок K-210, деталей 210 шт",3159,258,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,101989814,"Конструктор Yuetian Education 45300, деталей 280 шт",7770,161,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,148152958,"Конструктор Ziya Домик ZIYA 10, деталей 140 шт",1999,744,Δreviews=8 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,103377962,"Конструктор LEGO City 60312, деталей 94 шт",6746,276,Δreviews=4 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,132483451,"Конструктор LEGO Ninjago 71827, деталей 92 шт",6889,125,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,117540361,"Конструктор Brick Disney W2601-17, деталей 146 шт",273,119,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,101804079,"Конструктор Magnetspel Неокуб 216-01, деталей 216 шт",2718,215,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,147986650,"Магнитный конструктор в стиле Майнкрафт GPKSHOP, 142 деталей",8094,103,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,132483396,"Конструктор LEGO City 60451, деталей 184 шт",9940,46,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,152882934,"Конструктор LEGO Speed Champions Спортивный гиперкар Bugatti Vision GT 77253, де",14240,44,Δreviews=5 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,153877314,"Конструктор LEGO Мотоцикл Человека-паука против Призрачного гонщика 76335, детал",5101,35,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,150514650,"Конструктор LEGO Technic 42213, деталей 943 шт",31540,9,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,154039059,"Конструктор Happy Future Mineсraft 038893549, деталей 350 шт",11990,38,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
