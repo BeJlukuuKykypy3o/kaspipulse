@@ -1,0 +1,25 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,131529752,"Конструктор MY WORLD Minecraft Майнкрафт MW Конструктор LB606, деталей 503 шт",6424,12,2 строк → 1; min_price=6424; best_merchant='30276688'
+2_dedup,merged,duplicate_sku,131529752,"Конструктор MY WORLD Minecraft Майнкрафт MW Конструктор LB606, деталей 503 шт",6424,12,2 строк → 1; min_price=6424; best_merchant='30276688'
+2_dedup,merged,duplicate_sku,7202508,LEGO Star Wars Тяжелый разведывательный шагоход Первого ордена 75177,64999,0,2 строк → 1; min_price=64999; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,7202508,LEGO Star Wars Тяжелый разведывательный шагоход Первого ордена 75177,64999,0,2 строк → 1; min_price=64999; best_merchant='Vsetovarykz'
+2_dedup,merged,duplicate_sku,131301024,"Конструктор Amin Конструктор в ведре Bricks № 103 9945151, деталей 103 шт",2100,25,2 строк → 1; min_price=2100; best_merchant='30474749'
+2_dedup,merged,duplicate_sku,131301024,"Конструктор Amin Конструктор в ведре Bricks № 103 9945151, деталей 103 шт",2100,25,2 строк → 1; min_price=2100; best_merchant='30474749'
+2_dedup,merged,duplicate_sku,115790568,"Конструктор LEGO Friends 42605, деталей 981 шт",48510,2,2 строк → 1; min_price=48510; best_merchant='14627021'
+2_dedup,merged,duplicate_sku,115790568,"Конструктор LEGO Friends 42605, деталей 981 шт",48510,2,2 строк → 1; min_price=48510; best_merchant='14627021'
+6_outliers,flagged,abnormal_delta_reviews,116113041,"Конструктор магнитный конструктор 30174474_653088, деталей 60 шт",2553,1396,Δreviews=3 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,142963254,"Конструктор MiBaby Lilo and Stitch Mi-0018, деталей 470 шт",890,50,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,142939690,"Конструктор MiBaby Spongebob Squarepants Mi-5555, деталей 662 шт",1490,75,Δreviews=6 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,113730776,"Конструктор Домики 452339, деталей 98 шт",899,1057,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,108191196,"435637, деталей 114 шт",3879,1066,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,148152958,"Конструктор Ziya Домик ZIYA 10, деталей 140 шт",1999,784,Δreviews=8 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,132402954,"Конструктор LEGO Creator 3-in-1 31159, деталей 153 шт",7995,177,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,119300176,"Конструктор Minecraft 14159008_035503799, деталей 820 шт",7397,96,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,109401223,"Конструктор Funny toys ведро 103 T2843, деталей 103 шт",2000,153,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,117540367,"Конструктор Brick Disney bricks1, деталей 145 шт",298,79,Δreviews=4 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,152755475,"Конструктор LEGO Ninjago 71866, деталей 447 шт",28000,26,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,152759450,"Конструктор LEGO Technic 42218, деталей 117 шт",4980,42,Δreviews=4 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,152298158,"Конструктор LEGO Minecraft 21585, деталей 233 шт",9740,50,Δreviews=3 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,153858010,"Конструктор LEGO Приключения Стива в тайге 21583, деталей 79 шт",4640,41,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,153877314,"Конструктор LEGO Мотоцикл Человека-паука против Призрачного гонщика 76335, детал",5102,45,Δreviews=2 > threshold=1 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,153877303,"Конструктор LEGO Человек-паук на мотоцикле против Носорога 11206, деталей 61 шт",4840,44,Δreviews=5 > threshold=1 (Q3+3.0·IQR)
